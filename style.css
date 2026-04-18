@@ -82,8 +82,14 @@ section {
   border-radius: 12px;
 }
 
-.contact-info {
-  text-align: center;
+.contact-info a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
 }
 
 footer {
